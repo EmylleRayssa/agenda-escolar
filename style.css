@@ -1,0 +1,92 @@
+/* ===== BODY E FUNDO ===== */
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+
+  /* Fundo com gradiente + logo escolar no canto inferior esquerdo */
+  background: 
+    linear-gradient(135deg, rgba(168, 237, 234, 0.6), rgba(254, 214, 227, 0.6)),
+    url('logo-escolar.png') no-repeat bottom left;
+  background-size: 200px auto;
+  background-blend-mode: lighten;
+}
+
+/* ===== CAIXA DA AGENDA ===== */
+.agenda {
+  background-color: white;
+  padding: 30px 40px;
+  width: 350px;
+  max-width: 90vw;
+  text-align: center;
+  border-radius: 12px;
+
+  /* Borda laranja suave */
+  border: 2px solid rgba(255, 140, 66, 0.15);
+
+  /* Sombra leve para profundidade */
+  box-shadow: 0 6px 20px rgba(255, 140, 66, 0.1);
+}
+
+/* ===== ÍCONE NO TÍTULO ===== */
+.icone-titulo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* ===== INPUTS E SELECT ===== */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #ff8c42;
+  outline: none;
+}
+
+/* ===== BOTÃO ===== */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #ff8c42; /* laranja suave infantil */
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  box-shadow: 0 3px 8px rgba(255, 140, 66, 0.3);
+}
+
+button:hover {
+  background-color: #ff7000;
+  box-shadow: 0 5px 12px rgba(255, 112, 0, 0.5);
+}
+
+/* ===== MENSAGEM ===== */
+#mensagem {
+  margin-top: 20px;
+  font-weight: bold;
+  white-space: pre-line;
+  color: #2a662a; /* verde escuro para mensagem positiva */
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* ===== PLACEHOLDER MAIS VISÍVEL ===== */
+input::placeholder, select::placeholder {
+  color: #999;
+}
